@@ -23,7 +23,7 @@ This is a Java-based desktop application for managing hostel mess data using JDB
 ## 🛠️ Setup Instructions
 
 ### 1. Clone Repository
-git clone https://github.com/SHUBHAM15200607/mess-management-system.git
+git clone https://github.com/SHUBHAM15200607/Projects.git
 
 ### 2. Setup Database
 Open MySQL and run:
